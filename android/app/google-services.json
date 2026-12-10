@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1023089130964",
+    "project_id": "mobi-lab5",
+    "storage_bucket": "mobi-lab5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023089130964:android:4178359b2357a59afe2a41",
+        "android_client_info": {
+          "package_name": "com.takingnote"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1023089130964-onsrrv8ssesl835v0pcs78u0mig7hpe2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.takingnote",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "1023089130964-u98j6f3nq72ajrrbplbepn5h4s032i7c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCayHnw2QvmL0a_tWkJu5YHrrHlZ6U3lmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1023089130964-u98j6f3nq72ajrrbplbepn5h4s032i7c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
